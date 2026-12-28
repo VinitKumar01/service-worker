@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": [],
+    "rootDir": "src",
+    "outDir": "node_modules/.cache/tsc/client",
+    "tsBuildInfoFile": "node_modules/.cache/tsc/client.tsbuildinfo"
+  },
+  "files": ["src/main.ts"]
+}

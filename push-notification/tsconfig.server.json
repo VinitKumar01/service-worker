@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ESNext"],
+    "types": ["bun"],
+    "rootDir": "src",
+    "outDir": "node_modules/.cache/tsc/server",
+    "tsBuildInfoFile": "node_modules/.cache/tsc/server.tsbuildinfo"
+  },
+  "files": ["src/server.ts"]
+}
